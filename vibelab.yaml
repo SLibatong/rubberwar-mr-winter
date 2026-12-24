@@ -1,0 +1,51 @@
+# PICO Vibe Lab release configuration (prepared locally for 1.2.6 / 圣诞空间奇境征集赛)
+# Run `pico-release-cli-cn add` after logging in to validate and create the cloud draft.
+
+app:
+  name: "橡皮大战MR·冬"
+  slogan: "课间十分钟的纸艺橡皮对决，在 MR 里把同桌的橡皮弹下课桌。"
+  description: |
+    《橡皮大战MR·冬》1.2.6 是「中国校园纸艺」风格的 MR 课间橡皮弹射对决：把一张作业本纸桌放到你的桌面或地板，和纸艺同学、圣诞角色轮流弹射橡皮，先把对方全部弹下桌面即获胜。
+
+    【冬季/圣诞内容】圣诞挑战新增霍莉与神秘对手圣诞老人两位纸艺角色、圣诞教室黑板与圣诞树 / 礼盒 / 花环 / 拐杖糖 / 圣诞帽等粉笔小物；第一次进入最终关前会保密对手身份。标题页与启动器名同步改为「橡皮大战MR·冬」，并换上 1024×1024 纸艺冬季图标。
+
+    【玩法】6 款橡皮（白刃·零式、压路机·重岩、回旋·旋风刃、风筝·轻羽、紫电·穿甲钉、铁壁·不动城）、5 关主线与圣诞挑战；每关胜利后三选一配件，可搭配弹射、摩擦、反弹等词条；含成就与中英双语菜单。
+
+    【MR 交互】支持手势捏合与手柄两种操作：捏住橡皮蓄力、松手弹射，把橡皮弹向对手；纸桌可摆放在真实桌面或地板上。
+
+    【开发者提示】本版本为圣诞空间奇境征集赛准备版本；手势、透视、桌面定位与 90Hz 帧率仍待头显实机验收。建议在 PICO Space Pro 上体验。
+  tags: [vibelab_server_vibe_app_tag_action_shooter]
+  category: game
+  icon: assets/icon.jpg
+  landscape: assets/landscape.png
+  detail_images:
+    - assets/detail-1.png
+    - assets/detail-2.png
+    - assets/detail-3.png
+    - assets/detail-4.png
+    - assets/detail-5.png
+    - assets/detail-6.png
+  videos: []
+
+version:
+  name: "1.2.6"
+  notes: |
+    1.2.6（版本码 14）· 参加「圣诞空间奇境」征集赛
+    - 品牌改名「橡皮大战MR·冬」：启动器应用名、标题页冬季报头「橡 皮 大 战 · 冬 / RUBBER WAR · WINTER」与 1024×1024 纸艺冬季图标同步更新。
+    - 校园/圣诞粉笔小物：红领巾、小红花、奖状、圣诞帽、小礼盒、圣诞袜、拐杖糖、圣诞树、铃铛、花环、姜饼人；按屏落位到标题、设置、剧情、战前、对手登场、三选一、成就、结算与圣诞菜单。
+    - 粉笔涂鸦层修复：闭合小图标与短笔画渐变，涂鸦分层校验扩到 9 屏。
+    - 自动验收 418 项全部通过；主线 400 局与圣诞两组各 80 局回归输出与基线一致。
+    - 已知限制：尚未完成头显/模拟器实机验收；本次素材为编辑器取景草稿，正式提交前建议替换为真机运行态素材。
+  contact_email: ""
+  review_notes: |
+    本包为「橡皮大战MR·冬」1.2.6 开发版，标题页红头为冬季版；点「开始」进入主线，圣诞挑战入口在标题页/模式选择内。
+    支持手势捏合与手柄两种输入；MR 纸桌可摆在真实桌面或地板上。
+    推荐 PICO Space Pro 头显体验。本包尚未完成头显实机验收；随包附上的是编辑器取景素材。
+build:
+  repo_url: "https://github.com/SLibatong/rubberwar-mr"
+  repo_visibility: public
+  tech_stack: unity
+  ai_tool: "Trae CN + Codex CLI"
+  ai_model: "DeepSeek-V4.1"
+  features: [hand_tracking, mixed_reality, controller_support]
+  teammates: []
