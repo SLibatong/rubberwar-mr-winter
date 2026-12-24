@@ -2,6 +2,7 @@
 # Run `pico-release-cli-cn add` after logging in to validate and create the cloud draft.
 
 app:
+  id: "7722828674034073619"
   name: "橡皮大战MR·冬"
   slogan: "课间十分钟的纸艺橡皮对决，在 MR 里把同桌的橡皮弹下课桌。"
   description: |
@@ -14,7 +15,7 @@ app:
     【MR 交互】支持手势捏合与手柄两种操作：捏住橡皮蓄力、松手弹射，把橡皮弹向对手；纸桌可摆放在真实桌面或地板上。
 
     【开发者提示】本版本为圣诞空间奇境征集赛准备版本；手势、透视、桌面定位与 90Hz 帧率仍待头显实机验收。建议在 PICO Space Pro 上体验。
-  tags: [vibelab_server_vibe_app_tag_action_shooter]
+  tags: [ vibelab_server_vibe_app_tag_action_shooter ]
   category: game
   icon: assets/icon.jpg
   landscape: assets/landscape.png
@@ -47,5 +48,5 @@ build:
   tech_stack: unity
   ai_tool: "Trae CN + Codex CLI"
   ai_model: "DeepSeek-V4.1"
-  features: [hand_tracking, mixed_reality, controller_support]
+  features: [ hand_tracking, mixed_reality, controller_support ]
   teammates: []
