@@ -43,7 +43,7 @@ version:
     支持手势捏合与手柄两种输入；MR 纸桌可摆在真实桌面或地板上。
     推荐 PICO Space Pro 头显体验。本包尚未完成头显实机验收；随包附上的是编辑器取景素材。
 build:
-  repo_url: "https://github.com/SLibatong/rubberwar-mr"
+  repo_url: "https://github.com/SLibatong/rubberwar-mr-winter"
   repo_visibility: public
   tech_stack: unity
   ai_tool: "Trae CN + Codex CLI"
