@@ -20,7 +20,7 @@ android {
     }
 
     defaultConfig {
-        applicationId "com.rubberwar.mr"
+        applicationId "com.rubberwar.mr.winter"
         versionName "1.2.6"
         minSdk 29
         targetSdk 36
