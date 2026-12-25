@@ -8,7 +8,7 @@ dependencies {
 }
 
 android {
-    namespace "com.rubberwar.mr"
+    namespace "com.rubberwar.mr.winter"
     ndkPath "/Users/lisitong/Downloads/PICO-XR/.engine/PlaybackEngines/AndroidPlayer/NDK"
     ndkVersion "27.2.12479018"
     compileSdk 36
@@ -21,10 +21,10 @@ android {
 
     defaultConfig {
         applicationId "com.rubberwar.mr.winter"
-        versionName "1.2.6"
+        versionName "1.3.7"
         minSdk 29
         targetSdk 36
-        versionCode 14
+        versionCode 25
 
         ndk {
             abiFilters "arm64-v8a"

@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "processor_revision": "il2cpp-prebuild-v6",
-  "il2cpp_so_sha256": "d95c11f44f81275cd765beee4d19baa3abbc8bcd1519cd5a15c26d46f4044c5f",
-  "global_metadata_sha256": "0ab64222e3b7f252fb441342f449c073c24733535126627b602b3bd15bfc48a3",
+  "il2cpp_so_sha256": "41f0f8518b9425f96138330d1033cc1763c1316a60f4fd71e9ea19ca679eb223",
+  "global_metadata_sha256": "4f740cbd475cdf4cab16dd3e94da56e3762768ca6255161b82cc1453f3f6424c",
   "unity_version": "6000.3.28f1",
   "unity_template_version": "23",
   "ndk_version": "27.2.12479018",
@@ -25,7 +25,7 @@
     },
     {
       "name": "libil2cpp.so",
-      "sha256": "d95c11f44f81275cd765beee4d19baa3abbc8bcd1519cd5a15c26d46f4044c5f"
+      "sha256": "41f0f8518b9425f96138330d1033cc1763c1316a60f4fd71e9ea19ca679eb223"
     },
     {
       "name": "libmain.so",
@@ -33,8 +33,8 @@
     },
     {
       "name": "libunity.so",
-      "sha256": "17e4c83e82dd9bbb278edaf2ba88ee0b8e0e315e61aeceef92702275722238fa"
+      "sha256": "b135716866ea15b837e0442984e32bf14b0f5d8ba4c9083131c609cfdc4d504b"
     }
   ],
-  "generated_at": "2026-12-24T15:42:21.323691+00:00"
+  "generated_at": "2026-12-25T12:07:58.911081+00:00"
 }
